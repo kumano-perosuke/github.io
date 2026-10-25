@@ -1,0 +1,51 @@
+.title {
+    font: italic bold 1.2em monospace;
+    font-size: midium;
+    margin: 4px;
+    text-align: left;
+}
+
+.clock {
+    font-size: 20px;
+    padding-left: 40px;
+    text-align: left;
+}
+
+.widgets {
+    height: 40px;
+    width: 80px;
+}
+.weather {
+    height: 40%;
+    width: 80%;
+}
+
+.chart {
+    height: 2%;
+    width: 4%;
+}
+
+.content {
+    padding: 0.4px;
+    margin-left: 14px;
+    margin-right: 14px;
+    text-align: center;
+}
+
+.content-img {
+    width: 120px;
+}
+
+.content-text {
+    padding: 0.2px;
+}
+
+.content-title {
+    font: 100% fantasy;
+    padding: 0.2px;
+    margin: 10px;
+}
+
+.horizontal-text {
+  writing-mode: horizontal-tb;
+}

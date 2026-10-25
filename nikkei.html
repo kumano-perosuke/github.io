@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>日経平均 リアルタイムモニター</title>
+    <style>
+        body {
+            font-family: 'Helvetica Neue', Arial, sans-serif;
+            background-color: #f4f7f6;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 60vh;
+            margin: 0;
+        }
+        .card {
+            background: white;
+            /* padding: 30px; */
+            padding: 15px;
+            border-radius: 12px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+            /* text-align: center; */
+            text-align: left;
+            width: 320px;
+        }
+        h1 {
+            /* font-size: 1.5rem; */
+            font-size: 1.2rem;
+            color: #333;
+            /* margin-bottom: 5px; */
+            margin-bottom: 3px;
+        }
+        .price {
+            /*font-size: 2.5rem; */
+            font-size: 1.0rem;
+            font-weight: bold;
+            color: #111;
+            /*margin: 15px 0; */
+            margin: 8px 0;
+        }
+        .change {
+            /* font-size: 1.1rem; */
+            font-size: 0.6rem;
+            font-weight: 500;
+        }
+        .up { color: #eb4d4b; }
+        .down { color: #0984e3; }
+        .time {
+            /* font-size: 0.8rem; */
+            font-size: 0.6rem;
+            color: #777;
+            /* margin-top: 15px; */
+            margin-top: 8px;
+            white-space: pre-wrap;
+        }
+    </style>
+</head>
+<body>
+
+<div class="card">
+    <h1>日経平均株価 (Nikkei 225)</h1>
+    <div id="stock-price" class="price">Loading...</div>
+    <div id="stock-change" class="change">-- (--%)</div>
+    <div id="update-time" class="time">同期中...</div>
+</div>
+
+<script>
+    async function fetchNikkeiPrice() {
+        // エディタが勝手にURLを削除・縮小するのを防ぐため、文字を完全にバラバラにして合体させます
+        const p1 = 'ht' + 'tps' + '://' + 'query' + '1.' + 'fin' + 'ance' + '.' + 'yah' + 'oo' + '.c' + 'om';
+        const p2 = '/' + 'v8' + '/' + 'fin' + 'ance' + '/' + 'ch' + 'art' + '/';
+        const p3 = '%5' + 'eN' + '22' + '5'; // 「^N225」を完全に暗号化（エディタが壊せない形）にしました
+        const p4 = '?in' + 'ter' + 'val' + '=1' + 'm&r' + 'an' + 'ge' + '=1' + 'd';
+        
+        const url = p1 + p2 + p3 + p4;
+        
+        try {
+            const response = await fetch(url);
+            const data = await response.json();
+            
+            const meta = data.chart.result[0].meta;
+            const priceNum = meta.regularMarketPrice;
+            const previousClose = meta.previousClose;
+            const changeNum = priceNum - previousClose;
+            const changePercent = (changeNum / previousClose) * 100;
+
+            document.getElementById('stock-price').innerText = '¥' + priceNum.toLocaleString('ja-JP', { minimumFractionDigits: 2 });
+            
+            const changeEl = document.getElementById('stock-change');
+            const plusSign = changeNum >= 0 ? '+' : '';
+            changeEl.innerText = plusSign + changeNum.toFixed(2) + ' (' + plusSign + changePercent.toFixed(2) + '%)';
+            changeEl.className = changeNum >= 0 ? "change up" : "change down";
+
+            const now = new Date();
+            //document.getElementById('update-time').innerText = '最終更新: ' + now.toLocaleTimeString() + '\n(データ同期完了)';
+            document.getElementById('update-time').innerText = '最終更新: ' + now.toLocaleTimeString() + '(データ同期完了)';
+
+        } catch (error) {
+            console.error("第1回線エラー、バックアップへ移行:", error);
+            fetchNikkeiPriceBackup();
+        }
+    }
+
+    async function fetchNikkeiPriceBackup() {
+        // 予備回線も同様にバラバラにしてエディタの誤認識を防ぎます
+        const proxy = 'ht' + 'tps' + '://' + 'api' + '.al' + 'lor' + 'igi' + 'ns' + '.w' + 'in' + '/g' + 'et' + '?u' + 'rl' + '=';
+        const target = encodeURIComponent('https://yahoo.com^N225?interval=1m&range=1d');
+        const url = proxy + target;
+
+        try {
+            const response = await fetch(url);
+            const rawData = await response.json();
+            const data = JSON.parse(rawData.contents);
+            
+            const meta = data.chart.result[0].meta;
+            const priceNum = meta.regularMarketPrice;
+            const previousClose = meta.previousClose;
+            const changeNum = priceNum - previousClose;
+            const changePercent = (changeNum / previousClose) * 100;
+
+            document.getElementById('stock-price').innerText = '¥' + priceNum.toLocaleString('ja-JP', { minimumFractionDigits: 2 });
+            
+            const changeEl = document.getElementById('stock-change');
+            const plusSign = changeNum >= 0 ? '+' : '';
+            changeEl.innerText = plusSign + changeNum.toFixed(2) + ' (' + plusSign + changePercent.toFixed(2) + '%)';
+            changeEl.className = changeNum >= 0 ? "change up" : "change down";
+
+            const now = new Date();
+            document.getElementById('update-time').innerText = '最終更新(予備回線): ' + now.toLocaleTimeString();
+        } catch (e) {
+            document.getElementById('stock-price').innerText = "通信エラー";
+            document.getElementById('update-time').innerText = "通信環境を確認してください。";
+        }
+    }
+
+    fetchNikkeiPrice();
+    setInterval(fetchNikkeiPrice, 10000); 
+</script>
+</body>
+</html>
