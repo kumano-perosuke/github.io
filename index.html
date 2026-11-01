@@ -4,278 +4,77 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Sweet Bear Perosuke's Official Home Page</title>
-    <script src="https://cdn.tailwindcss.com"></script>
-    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
     <link href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@400;500;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/style.css">
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    fontFamily: {
-                        sans: ['"M PLUS Rounded 1c"', 'sans-serif'],
-                    },
-                    colors: {
-                        perosuke: {
-                            50: '#fffbf0',
-                            100: '#ffedd5',
-                            200: '#fed7aa',
-                            300: '#fdba74',
-                            400: '#fb923c',
-                            500: '#f97316',
-                            600: '#ea580c',
-                            bg: '#fbf8f3',
-                            border: '#e5dcd0'
-                        }
-                    }
-                }
-            }
-        }
-    </script>
-    <style>
-        body {
-            background-color: #f7f4ee;
-            color: #4a3e3d;
-        }
-        .sketch-border {
-            border: 2px solid #5a4a42;
-        }
-        .card-shadow {
-            box-shadow: 0 4px 15px -1px rgba(90, 74, 66, 0.08), 0 2px 6px -1px rgba(90, 74, 66, 0.04);
-        }
-    </style>
-    <link rel="stylesheet" href="https://pyscript.net">
-    <script type="module" src="https://pyscript.net"></script>
-    <!-- 外部ライブラリを使うための設定 -->
-    <script type="py-config">
-        {
-            "packages": ["beautifulsoup4", "lxml"]
-        }
-    </script>
+    <script src="./js/changeSource.js"></script>
 </head>
-<body class="font-sans antialiased min-h-screen flex flex-col p-2 sm:p-4 md:p-6 max-w-7xl mx-auto">
-
-    <header class="bg-white sketch-border rounded-2xl p-4 md:p-6 mb-4 card-shadow flex flex-col sm:flex-row items-center justify-between gap-4 relative overflow-hidden">
-        <div class="flex items-center gap-3">
-            <!--
-            <div class="bg-amber-100 p-2.5 rounded-2xl border-2 border-amber-800/20">
-                <i class="fa-solid font-bold text-2xl text-amber-700 fa-paw"></i>
-            </div>
-            -->
-            <div>
-                <h1 class="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-amber-950 tracking-wide">
-                    Sweet Bear Perosuke's
-                </h1>
-                <p class="text-lg sm:text-2xl font-bold text-amber-800/80 tracking-wider">
-                    Official Home Page
-                </p>
-                <p class="title">
-                    クマのぺろすけのホームページ
-                </p>
-            </div>
-            <div class="clock">
-                <p>
-                    <span id="realtime-date"></span>
-                </p>
-                <p>
-                    <span id="realtime-clock">--:--:--</span>
-                </p>
-                <script src="./js/clock.js"></script>
-            </div>
+<body>
+    <header>
+        <div class="title">
+            <h1 class="eng-title">
+                Sweet Bear Perosuke's
+            </h1>
+            <h1 class="eng-title">
+                Official Home Page
+            </h1>
+            <p class="jap-title">
+                ～クマのぺろすけのホームページ～
+            </p>
         </div>
-
-        <!-- Mascot Illustration (Bear with Glasses & Peace Sign) -->
-        <div class="flex items-center gap-3 bg-amber-50 px-4 py-2 rounded-2xl border border-amber-200">
-            <div><img src="img/perosuke.png" alt="perosuke" width="200"></div>
+        <div class="clock">
+            <p>
+                <span id="realtime-date"></span>
+            </p>
+            <p>
+                <span id="realtime-clock">--:--:--</span>
+            </p>
+            <script src="./js/clock.js"></script>
+        </div>
+        <div class="header-image">
+            <!--<img alt="perosuke" width="300" id="top-image">-->
+            <iframe id="header-image-src" class="header-image-src" src="dance.html" scrolling="no"></iframe>
         </div>
     </header>
 
-    <div class="flex flex-col md:flex-row gap-4 flex-grow">
-        
-        <aside class="w-full md:w-56 bg-white sketch-border rounded-2xl p-4 card-shadow flex-shrink-0 flex flex-col justify-between">
-            <div>
-                <div class="border-b-2 border-amber-100 pb-2 mb-3 px-2 flex items-center gap-2">
-                    <i class="fa-solid fa-compass text-amber-600"></i>
-                    <h2 class="font-bold text-amber-950 text-lg">メニュー</h2>
+    <div class="main-aria">
+        <aside class="side-menu">
+            <div class="menu">
+                <div class="menu-header">
+                    メニュー
                 </div>
-                <nav class="space-y-1.5">
-                    <a href="#" class="flex items-center gap-3 px-3 py-2.5 rounded-xl bg-amber-500 text-white font-bold transition-all shadow-sm">
-                        <i class="fa-solid fa-house w-5 text-center"></i>
-                        <span>TOP</span>
-                    </a>
-                    <!--
-                    <a href="https://www.google.com" target="_blank" class="flex items-center gap-3 px-3 py-2.5 rounded-xl text-stone-700 hover:bg-amber-50 font-bold transition-all border border-transparent hover:border-amber-200">
-                        <i class="fa-brands fa-google text-blue-500 w-5 text-center"></i>
-                        <span>Google</span>
-                    </a>
-                    <a href="https://www.yahoo.co.jp" target="_blank" class="flex items-center gap-3 px-3 py-2.5 rounded-xl text-stone-700 hover:bg-amber-50 font-bold transition-all border border-transparent hover:border-amber-200">
-                        <i class="fa-bold text-red-500 w-5 text-center">Y!</i>
-                        <span>Yahoo</span>
-                    </a>
-                    <a href="https://www.msn.com" target="_blank" class="flex items-center gap-3 px-3 py-2.5 rounded-xl text-stone-700 hover:bg-amber-50 font-bold transition-all border border-transparent hover:border-amber-200">
-                        <i class="fa-brands fa-microsoft text-blue-600 w-5 text-center"></i>
-                        <span>MSN</span>
-                    </a>
-                    -->
-                    <a href="#" class="flex items-center gap-3 px-3 py-2.5 rounded-xl text-stone-700 hover:bg-amber-50 font-bold transition-all border border-transparent hover:border-amber-200">
-                        <i class="fa-solid fa-share-nodes text-emerald-500 w-5 text-center"></i>
-                        <span>SNS</span>
-                    </a>
-                    <a href="#" class="flex items-center gap-3 px-3 py-2.5 rounded-xl text-stone-700 hover:bg-amber-50 font-bold transition-all border border-transparent hover:border-amber-200">
-                        <i class="fa-solid fa-heart text-rose-500 w-5 text-center"></i>
-                        <span>ライフ</span>
-                    </a>
-                    <a href="#" class="flex items-center gap-3 px-3 py-2.5 rounded-xl text-stone-700 hover:bg-amber-50 font-bold transition-all border border-transparent hover:border-amber-200">
-                        <i class="fa-solid fa-coins text-amber-500 w-5 text-center"></i>
-                        <span>マネー</span>
-                    </a>
+                <nav class="menu-menu">
+                    <div class="menu-item">
+                        <div onclick="changeSource('contents', './home.html'); changeSource('header-image-src', './dance.html');" tabindex="0" role="button">HOME</div>
+                        <!-- <script src="./js/changeSource.js"></script> -->
+                    </div>
+                    <div id="selfIntroduce" class="menu-item">
+                        <div onclick="changeSource('contents', './selfIntroduce.html'); changeSource('header-image-src', './hoop.html');" tabindex="0" role="button">自己紹介</div>
+                        <!-- <script src="./js/changeSource.js"></script> -->
+                    </div>
+                    <div class="menu-item">
+                        <span>イラスト集</span>
+                    </div>
+                    <div class="menu-item">
+                        <span>更新履歴</span>
+                    </div>
                     
                     <!-- Placeholder Dot Menu -->
+                    <!-- 
                     <div class="pt-2 px-3 text-stone-400 font-extrabold tracking-widest text-center">
                         ⋮
                     </div>
+                    -->
                 </nav>
             </div>
-
-            <div class="mt-6 p-3 bg-amber-50 rounded-xl border border-amber-200 text-center text-xs text-amber-900">
-                <p class="font-bold">✨ Perosuke Web ✨</p>
-                <p class="text-stone-500 mt-0.5">v1.0.0 Sketch Mode</p>
+            <div class="version-info">
+                <p>✨ Perosuke Web ✨</p>
+                <p>v1.0.0 Sketch Mode</p>
             </div>
         </aside>
-
-        <main class="flex-grow flex flex-col gap-4">
-            
-            <!-- Top Info Bar Widgets (天気, 日時, 日経平均) -->
-            <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
-                <!-- Weather Widget (天気 ☀️) -->
-                <div class="horizontal-text">
-                <!-- <div class="bg-white sketch-border rounded-xl p-3.5 card-shadow flex items-center justify-between"> -->
-                    <div>天気</div>
-                    <div id="ww_db6daca7366c1" v='1.3' loc='id' a='{"t":"horizontal","lang":"ja","sl_lpl":1,"ids":[],"font":"Arial","sl_ics":"one_a","sl_sot":"celsius","cl_bkg":"image","cl_font":"#FFFFFF","cl_cloud":"#FFFFFF","cl_persp":"#81D4FA","cl_sun":"#FFC107","cl_moon":"#FFC107","cl_thund":"#FF5722"}'>More forecasts: <a href="https://oneweather.org/ja/tokyo/10_days/" id="ww_db6daca7366c1_u" target="_blank">東京天気 10日間</a></div><script async src="./js/weather.js"></script>
-                </div>
-                <!-- ニュース -->
-                <div class="horizontal-text">
-                <!-- <div class="bg-white sketch-border rounded-xl p-3.5 card-shadow flex items-center justify-between"> -->
-                    <div>ニュース</div>
-                    <iframe src="./news.html"></iframe>
-                </div>
-                <!-- Nikkei 225 Widget (日経平均) -->
-                <div class="horizontal-text">
-                <!-- <div class="bg-white sketch-border rounded-xl p-3.5 card-shadow flex items-center justify-between"> -->
-                    <div>株価</div>
-                    <iframe src="./nikkei.html"></iframe>
-                </div>             
-            </div>
-
-            <div class="bg-white sketch-border rounded-2xl p-5 md:p-6 card-shadow flex-grow flex flex-col min-h-[380px]">
-                <div class="content-title">LINEスタンプ売ってるベア！よろしくベア！</div>
-                <div class="flex gap-1 bg-stone-100 p-1 rounded-xl text-xs font-bold">
-                    <div class="content">
-                        <a href="https://store.line.me/stickershop/product/1018026/ja" target="_blank">
-                            <img src="img/line_kumano_perosuke.png" class="content-img">
-                            <p class="conten-text">クマのぺろすけ</p>
-                        </a>
-                    </div>
-                    <div class="content">
-                        <a href="https://store.line.me/stickershop/product/1273275/ja" target="_blank">
-                            <img src="img/line_perosuke_job.png" class="content-img">
-                            <p class="conten-text">ぺろすけのお仕事図鑑</p>
-                        </a>
-                    </div>
-                    <div class="content">
-                        <a href="https://store.line.me/stickershop/product/1314319/ja" target="_blank">
-                            <img src="img/line_perosuke_english.png" class="content-img">
-                            <p class="conten-text">ぺろすけの英会話</p>
-                        </a>
-                    </div>
-                    <div class="content">
-                        <a href="https://store.line.me/stickershop/product/20410373/ja" target="_blank">
-                            <img src="img/line_perosuke_business.png" class="content-img">
-                            <p class="conten-text">仕事熊ぺろすけ</p>
-                        </a>
-                    </div>
-                    <div class="content">
-                        <a href="https://store.line.me/stickershop/product/20513974/ja" target="_blank">
-                            <img src="img/line_daily_life.png" class="content-img">
-                            <p class="conten-text">ぺろすけの日常</p>
-                        </a>
-                    </div>
-                    <div class="content">
-                        <a href="https://store.line.me/stickershop/product/1175339/ja" target="_blank">
-                            <img src="img/line_perosuke_yoga.png" class="content-img">
-                            <p class="conten-text">クマのヨガお</p>
-                        </a>
-                    </div>
-                </div>
-            </div>
-            <div class="bg-white sketch-border rounded-2xl p-5 md:p-6 card-shadow flex-grow flex flex-col min-h-[380px]">
-                <div class="content-title">SNSもフォローしてベア！　　てか、しろ！</div>
-                <div class="flex gap-1 bg-stone-100 p-1 rounded-xl text-xs font-bold">
-                    <div class="content">
-                        <a href="https://www.instagram.com/kumano_perosuke/" target="_blank">
-                            <img src="img/Instagram.png" class="content-img">
-                            <p class="conten-text">インスタグラム</p>
-                        </a>
-                    </div>
-                    <div class="content">
-                        <a href="https://www.threads.com/@kumano_perosuke" target="_blank">
-                            <img src="img/threads.png" class="content-img">
-                            <p class="conten-text">threads</p>
-                        </a>
-                    </div>
-                    <div class="content">
-                        <a href="https://x.com/kumachanrk" target="_blank">
-                            <img src="img/X.png" class="content-img">
-                            <p class="conten-text">X（最近サボってる…）</p>
-                        </a>
-                    </div>
-                </div>
-            </div>
+        <main class="main">
+            <!--<iframe src="./top.html" style="width: 100%; height: 100%;"></iframe>-->
+            <iframe id="contents" src="./home.html" class="iframe" scrolling="no"></iframe>
         </main>
     </div>
-
-    <!--<script>
-        // Real-time Clock Function
-        function updateClock() {
-            const now = new Date();
-            
-            // Format Date
-            const year = now.getFullYear();
-            const month = String(now.getMonth() + 1).padStart(2, '0');
-            const date = String(now.getDate()).padStart(2, '0');
-            const dayNames = ['日', '月', '火', '水', '木', '金', '土'];
-            const day = dayNames[now.getDay()];
-            
-            document.getElementById('current-date').textContent = `${year}/${month}/${date} (${day})`;
-
-            // Format Time
-            const hours = String(now.getHours()).padStart(2, '0');
-            const minutes = String(now.getMinutes()).padStart(2, '0');
-            const seconds = String(now.getSeconds()).padStart(2, '0');
-            
-            document.getElementById('current-time').textContent = `${hours}:${minutes}:${seconds}`;
-        }
-
-        // Quote changer interaction
-        const quotes = [
-            "「きょうも一日がんばろう！甘いおやつタイムもお忘れなく👓✨」",
-            "「メガネをふく時は専用のクロスを使うのがペロスケ流だよ！」",
-            "「トップページのリンクから色んなサイトへジャンプしてみよう！」",
-            "「日経平均チェックでマネーの動きもしっかりチェック！」"
-        ];
-        let quoteIndex = 0;
-
-        function changeQuote() {
-            quoteIndex = (quoteIndex + 1) % quotes.length;
-            const quoteElem = document.querySelector('.mt-6 p.text-xs');
-            if (quoteElem) {
-                quoteElem.textContent = quotes[quoteIndex];
-            }
-        }
-
-        // Initialize clock & timer
-        updateClock();
-        setInterval(updateClock, 1000);
-    </script>-->
 </body>
 </html>

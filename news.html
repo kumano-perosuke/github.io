@@ -1,60 +1,17 @@
-<!DOCTYPE html>
-<html lang="ja">
-<head>
-    <meta charset="UTF-8">
-    <title>PyScript RSS Reader</title>
+
+        <a href="https://news.yahoo.co.jp/pickup/6600866?source=rss" target="_blank" style="white-space: nowrap;">ウが製油所攻撃再開 ロシア副首相</a><br>
     
-    <!-- 【重要】ここが正しく書き換わっているか確認してください -->
-    <link rel="stylesheet" href="https://pyscript.net">
-    <script type="module" src="https://pyscript.net"></script>
+        <a href="https://news.yahoo.co.jp/pickup/6600861?source=rss" target="_blank" style="white-space: nowrap;">参政・神谷氏 独AfD幹部と共鳴</a><br>
     
-    <!-- 外部ライブラリ（BeautifulSoup）を使うための設定 -->
-    <script type="py-config">
-        {
-            "packages": ["beautifulsoup4", "lxml"]
-        }
-    </script>
-</head>
-<body>
-
-    <!-- <h1>最新ニュース</h1> 00>
-    <!-- ニュースが表示される場所 -->
-    <div id="news-container">ニュースを読み込み中...</div>
-
-    <script type="py">
-        import asyncio
-        from pyscript import fetch, web
-        from bs4 import BeautifulSoup
-
-        async def fetch_news():
-            # Yahoo RSSのURL
-            target_url = "https://yahoo.co.jp"
-            
-            # 【修正】All Originsプロキシの正しいAPI形式（/get?url= を付与）
-            proxy_url = f"https://allorigins.win{target_url}"
-            
-            try:
-                response = await fetch(proxy_url)
-                data = await response.json()
-                
-                # プロキシから返ってきた結果（JSONの中のcontents）を解析
-                soup = BeautifulSoup(data['contents'], 'xml')
-                
-                news_html = ""
-                for item in soup.find_all("item")[:10]:
-                    title = item.title.get_text()
-                    link = item.link.get_text()
-                    news_html += f'<a href="{link}" target="_blank">{title}</a><br>'
-                
-                # HTMLの指定したIDの場所を書き換える
-                web.dom["#news-container"].html = news_html
-                
-            except Exception as e:
-                web.dom["#news-container"].html = f"エラーが発生しました: {e}"
-
-        # 非同期処理を実行
-        asyncio.ensure_future(fetch_news())
-    </script>
-
-</body>
-</html>
+        <a href="https://news.yahoo.co.jp/pickup/6600868?source=rss" target="_blank" style="white-space: nowrap;">高市首相 殉職した警察職員ら追悼</a><br>
+    
+        <a href="https://news.yahoo.co.jp/pickup/6600858?source=rss" target="_blank" style="white-space: nowrap;">屋根の修理中に転落か 男性死亡</a><br>
+    
+        <a href="https://news.yahoo.co.jp/pickup/6600869?source=rss" target="_blank" style="white-space: nowrap;">古着「オールドユニクロ」とは</a><br>
+    
+        <a href="https://news.yahoo.co.jp/pickup/6600862?source=rss" target="_blank" style="white-space: nowrap;">巨大キノコの新種「Dレックス」</a><br>
+    
+        <a href="https://news.yahoo.co.jp/pickup/6600864?source=rss" target="_blank" style="white-space: nowrap;">サンド伊達 言えない言葉いくつか</a><br>
+    
+        <a href="https://news.yahoo.co.jp/pickup/6600863?source=rss" target="_blank" style="white-space: nowrap;">新山千春 母の病判明時はショック</a><br>
+    

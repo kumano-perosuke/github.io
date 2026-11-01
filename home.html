@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sweet Bear Perosuke's Official Home Page</title>
+    <link href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@400;500;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        body {
+            background-color: #f7f4ee;
+            color: #4a3e3d;
+        }
+        .sketch-border {
+            border: 2px solid #5a4a42;
+        }
+        .card-shadow {
+            box-shadow: 0 4px 15px -1px rgba(90, 74, 66, 0.08), 0 2px 6px -1px rgba(90, 74, 66, 0.04);
+        }
+    </style>
+</head>
+<body class="home-body">   
+    <!-- Top Info Bar Widgets (天気, 日時, 日経平均) -->
+    <div class="weatherNewsNikkei">
+        <!-- Weather Widget (天気 ☀️) -->
+        <div class="weather">
+            <div class="title-small">天気</div>
+            <div class="weather-graphic" id="ww_db6daca7366c1" v='1.3' loc='id' a='{"t":"horizontal","lang":"ja","sl_lpl":1,"ids":[],"font":"Arial","sl_ics":"one_a","sl_sot":"celsius","cl_bkg":"image","cl_font":"#FFFFFF","cl_cloud":"#FFFFFF","cl_persp":"#81D4FA","cl_sun":"#FFC107","cl_moon":"#FFC107","cl_thund":"#FF5722"}'>
+                More forecasts: 
+                <a href="https://oneweather.org/ja/tokyo/10_days/" id="ww_db6daca7366c1_u" target="_blank">
+                    東京天気 10日間
+                </a>
+            </div>
+            <script async src="./js/weather.js"></script>
+        </div>
+        <!-- ニュース -->
+        <div class="news">
+            <div class="title-small">ニュース</div>
+            <iframe src="./news.html" style="width: 80%; height: 90%;"></iframe>
+        </div>
+        <!-- Nikkei 225 Widget (日経平均) -->
+        <div class="nikkei">
+            <div class="title-small">株価</div>
+            <iframe src="./nikkei.html" style="width: 80%; height: 98%;"></iframe>
+        </div>             
+    </div>
+
+    <!-- <div class="bg-white sketch-border rounded-2xl p-5 md:p-6 card-shadow flex-grow flex flex-col min-h-[200px]"> -->
+    <div class="home-advertisement">
+        <div class="content-title">LINEスタンプ売ってるベア！よろしくベア！</div>
+        <div class="ad-contents">
+            <div class="content">
+                <a href="https://store.line.me/stickershop/product/1018026/ja" target="_blank">
+                    <img src="img/line_kumano_perosuke.png" class="content-img">
+                    <p class="conten-text">クマのぺろすけ</p>
+                </a>
+            </div>
+            <div class="content">
+                <a href="https://store.line.me/stickershop/product/1273275/ja" target="_blank">
+                    <img src="img/line_perosuke_job.png" class="content-img">
+                    <p class="conten-text">ぺろすけのお仕事図鑑</p>
+                </a>
+            </div>
+            <div class="content">
+                <a href="https://store.line.me/stickershop/product/1314319/ja" target="_blank">
+                    <img src="img/line_perosuke_english.png" class="content-img">
+                    <p class="conten-text">ぺろすけの英会話</p>
+                </a>
+            </div>
+            <div class="content">
+                <a href="https://store.line.me/stickershop/product/20410373/ja" target="_blank">
+                    <img src="img/line_perosuke_business.png" class="content-img">
+                    <p class="conten-text">仕事熊ぺろすけ</p>
+                </a>
+            </div>
+            <div class="content">
+                <a href="https://store.line.me/stickershop/product/20513974/ja" target="_blank">
+                    <img src="img/line_daily_life.png" class="content-img">
+                    <p class="conten-text">ぺろすけの日常</p>
+                </a>
+            </div>
+            <div class="content">
+                <a href="https://store.line.me/stickershop/product/1175339/ja" target="_blank">
+                    <img src="img/line_perosuke_yoga.png" class="content-img">
+                    <p class="conten-text">クマのヨガお</p>
+                </a>
+            </div>
+        </div>
+    </div>
+    <!-- <div class="bg-white sketch-border rounded-2xl p-5 md:p-6 card-shadow flex-grow flex flex-col min-h-[200px]"> -->
+    <div class="home-advertisement">
+        <div class="content-title">SNSもフォローしてベア！</div>
+        <div class="ad-contents">
+            <div class="content">
+                <a href="https://www.instagram.com/kumano_perosuke/" target="_blank">
+                    <img src="img/Instagram.png" class="content-img">
+                    <p class="conten-text">インスタグラム</p>
+                </a>
+            </div>
+            <div class="content">
+                <a href="https://www.threads.com/@kumano_perosuke" target="_blank">
+                    <img src="img/threads.png" class="content-img">
+                    <p class="conten-text">threads</p>
+                </a>
+            </div>
+            <div class="content">
+                <a href="https://x.com/kumachanrk" target="_blank">
+                    <img src="img/X.png" class="content-img">
+                    <p class="conten-text">X（最近サボってる…）</p>
+                </a>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,16 +1,97 @@
+/* index */
+body {
+    height: 90rem;
+    display: grid;
+    grid-template-rows: 1fr 3fr;
+    background-color:rgb(220, 226, 214);
+}
+
+header {
+    height: 20rem;
+    display: grid;
+    grid-template-columns: 1.5fr 0.8fr 1fr;
+    /*border: 4px solid #333333;
+    border-radius: 4px;*/
+    background-color:rgb(234, 221, 119);
+}
+
 .title {
-    font: italic bold 1.2em monospace;
-    font-size: midium;
-    margin: 4px;
-    text-align: left;
+    padding: 4% 6% 2% 8%;
+}
+
+.eng-title {
+    width: 90%;
+    font-size: 2.4rem;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color:crimson;
+}
+
+.jap-title {
+    width: 90%;
+    white-space: nowrap;
+    font-size: 1.8rem;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    color:blue;
 }
 
 .clock {
-    font-size: 20px;
-    padding-left: 40px;
-    text-align: left;
+    padding: 18% 6% 2% 6%;
+    font-size: 2.0rem;
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-style:inherit;
+    color:darkgreen;
 }
 
+.header-image {
+    width: 90%;
+    padding: 1% 1% 1% 1%;
+}
+
+.header-image-src {
+    min-width: 90%;
+    min-height: 90%;
+}
+
+.main-aria {
+    height: 60rem;
+    display: grid;
+    grid-template-columns: 0.6fr 3.4fr;
+    gap: 0.4rem;
+    /*background-color:beige;*/
+}
+
+.side-menu {
+    /*height: 90%;*/
+    display: grid;
+    grid-template-rows: 2fr 1fr;
+    padding: 4% 2% 1% 5%;
+    background-color:rgb(191, 184, 172);
+}
+
+.menu-header {
+    font-size: 30px;
+    padding: 1% 1% 4% 1%;
+    background-color:rgb(109, 126, 158);
+}
+
+.menu-menu {
+    font-size: 20px;
+}
+
+.menu-item {
+    margin: 1% 0% 1% 4%;
+    background-color:aliceblue;
+}
+
+.version-info {
+    font-size: 14px;
+    padding: 30% 10% 0% 10%;
+}
+/*
+.main {
+    height: 90%;
+}
+*/
 .widgets {
     height: 40px;
     width: 80px;
@@ -23,13 +104,6 @@
 .chart {
     height: 2%;
     width: 4%;
-}
-
-.content {
-    padding: 0.4px;
-    margin-left: 14px;
-    margin-right: 14px;
-    text-align: center;
 }
 
 .content-img {
@@ -45,7 +119,74 @@
     padding: 0.2px;
     margin: 10px;
 }
-
+/*
 .horizontal-text {
   writing-mode: horizontal-tb;
+}
+*/
+.weather {
+    width: 100%;
+    height: 80%;
+}
+
+.news {
+    width:  40vh;
+    height: 26vh;
+}
+
+.nikkei {
+    width:  32vh;
+    height: 26vh;
+}
+
+.title-small {
+    font: 100% fantasy;
+    font-size: 20px;
+}
+
+.iframe {
+  border: none;
+  width: 100%;
+  height: 100%;
+}
+
+/* HOME */
+.home-body {
+    display: grid;
+    grid-template-rows: 20% 18% 18%;
+    /*width: 90%;*/
+    padding: 2% 10% 2% 10%;
+    background-color:rgb(198, 203, 210);
+}
+
+.weatherNewsNikkei {
+    display: grid;
+    /*grid-template-columns: 1fr 1fr 1fr;*/
+    grid-template-columns: 40% 30% 30%;
+    gap: 2%;
+    /*margin: 2% 2% 2% 2%;*/
+    width: 90%;
+    /*background-color:coral;*/
+}
+
+.weather-graphic {
+    max-width: 2rem;
+}
+
+.home-advertisement {
+    /*margin: 2% 2% 2% 2%;*/
+    margin-top: 2rem;
+    width: 90%;
+    /*background-color:coral;*/
+}
+
+.ad-contents {
+    display: flex;
+    gap: 2%;
+    margin: 2% 2% 2% 2%;
+}
+
+.content {
+    width: 16%;
+    text-align: center;
 }
