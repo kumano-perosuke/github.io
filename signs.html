@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sweet Bear Perosuke's Official Home Page</title>
+    <link rel="stylesheet" href="./css/style.css">
+    <script type="module" src="./js/eventListener.js"></script>
+</head>
+<body class="pictures" id="signs-page">
+    <div class="pictures-header">
+        <p>Directions And Signs 道案内・標識</p>
+    </div>
+    <div class="pictures-body">
+        <div class="picture">
+            <p>Under Construction<br>工事中</p>
+            <img class="popup-picture" id="underConstruction" src="./img/artBook/signs/underConstruction.png">
+        </div>
+        <div class="picture">
+            <p>Under Construction(Real)<br>工事中（実写）</p>
+            <img class="popup-picture" id="underConstructionReal" src="./img/artBook/signs/underConstructionReal.png">
+        </div>
+        <div class="picture">
+            <p>Keep Out<br>立入り禁止</p>
+            <img class="popup-picture" id="keepOut" src="./img/artBook/signs/keepOut.png">
+        </div>
+        <div class="picture">
+            <p>Keep Out(Real)<br>立入り禁止（実写）</p>
+            <img class="popup-picture" id="keepOutReal" src="./img/artBook/signs/keepOutReal.png">
+        </div>
+        <div class="picture">
+            <p>Entrance<br>入口</p>
+            <img class="popup-picture" id="entrance" src="./img/artBook/signs/entrance.png">
+        </div>
+        <div class="picture">
+            <p>Entrance(Real)<br>入口（実写）</p>
+            <img class="popup-picture" id="entranceReal" src="./img/artBook/signs/entranceReal.png">
+        </div>
+        <div class="picture">
+            <p>Exit<br>出口</p>
+            <img class="popup-picture" id="exit" src="./img/artBook/signs/exit.png">
+        </div>
+        <div class="picture">
+            <p>Exit(Real)<br>出口（実写）</p>
+            <img class="popup-picture" id="exitReal" src="./img/artBook/signs/exitReal.png">
+        </div>
+        <div class="picture">
+            <p>Watch Your Step<br>足元注意</p>
+            <img class="popup-picture" id="watchYourStep" src="./img/artBook/signs/watchYourStep.png">
+        </div>
+        <div class="picture">
+            <p>Watch Your Step(Real)<br>足元注意（実写）</p>
+            <img class="popup-picture" id="watchYourStepReal" src="./img/artBook/signs/watchYourStepReal.png">
+        </div>
+    </div>
+    <dialog id="picture-modal" class="modal">
+        <div class="modal-content">
+            <img id="modal-image" src="" alt="拡大画像">
+            <div id="modal-buttons">
+                <a href="./img/artBook/events/spring.png" download="spring.png"><button id="save-button">Save<br>保存</button></a>
+                <button type="button" id="print-button">Print<br>印刷</button>
+                <button id="close-button">Close<br>閉じる</button>
+            </div>
+        </div>
+    </dialog>
+</body>
+</html>

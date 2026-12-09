@@ -4,9 +4,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Sweet Bear Perosuke's Official Home Page</title>
-    <link href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@400;500;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/style.css">
-    <script src="./js/changeSource.js"></script>
+    <script type="module" src="./js/eventListener.js"></script>
 </head>
 <body>
     <header>
@@ -30,51 +29,57 @@
             </p>
             <script src="./js/clock.js"></script>
         </div>
-        <div class="header-image">
-            <!--<img alt="perosuke" width="300" id="top-image">-->
-            <iframe id="header-image-src" class="header-image-src" src="dance.html" scrolling="no"></iframe>
+        <div id="header-movie" class="header-image">
+            <!-- <img src="./img/dance/dance_0.png" id="dance" class="movie"> -->
+            <img src="./img/taisou/taisou_0.png" id="taisou" class="movie">
         </div>
     </header>
 
     <div class="main-aria">
-        <aside class="side-menu">
+        <aside class="left-side">
             <div class="menu">
                 <div class="menu-header">
-                    メニュー
+                    MENU<br>メニュー
                 </div>
                 <nav class="menu-menu">
-                    <div class="menu-item">
-                        <div onclick="changeSource('contents', './home.html'); changeSource('header-image-src', './dance.html');" tabindex="0" role="button">HOME</div>
-                        <!-- <script src="./js/changeSource.js"></script> -->
+                    <div class="menu-button">
+                        <div id="menu-home" tabindex="0" role="button">HOME<br>ホーム</div>
                     </div>
-                    <div id="selfIntroduce" class="menu-item">
-                        <div onclick="changeSource('contents', './selfIntroduce.html'); changeSource('header-image-src', './hoop.html');" tabindex="0" role="button">自己紹介</div>
-                        <!-- <script src="./js/changeSource.js"></script> -->
+                    <div class="menu-button">
+                        <div id="menu-self-intro" tabindex="0" role="button">Self Introduction<br>自己紹介</div>
                     </div>
-                    <div class="menu-item">
-                        <span>イラスト集</span>
+                    <div class="menu-button">
+                        <div id="menu-art-book" tabindex="0" role="button">Art Book<br>イラスト集</div>
                     </div>
-                    <div class="menu-item">
-                        <span>更新履歴</span>
+                    <div class="menu-button">
+                        <div id="menu-update-history" tabindex="0" role="button">Update History<br>更新履歴</div>
                     </div>
-                    
-                    <!-- Placeholder Dot Menu -->
-                    <!-- 
-                    <div class="pt-2 px-3 text-stone-400 font-extrabold tracking-widest text-center">
-                        ⋮
-                    </div>
-                    -->
                 </nav>
             </div>
-            <div class="version-info">
-                <p>✨ Perosuke Web ✨</p>
-                <p>v1.0.0 Sketch Mode</p>
+            <div class="left-affiliate">
+                <img src="./img/koujichu/koujichu_0.png">
+            </div>
+            <div class="clickMe">                
+                <img id="clickMe" src="./img/clickMe/clickMe.png">
             </div>
         </aside>
         <main class="main">
-            <!--<iframe src="./top.html" style="width: 100%; height: 100%;"></iframe>-->
-            <iframe id="contents" src="./home.html" class="iframe" scrolling="no"></iframe>
+            <iframe id="contents" src="./home.html" class="iframe"></iframe>
         </main>
+        <aside class="right-side">
+            <div class="right-affiliate">
+                <img src="./img/koujichu/koujichu_2.png">
+            </div>
+            <div class="right-affiliate">
+                <img src="./img/koujichu/koujichu_1.png">
+            </div>
+            <div class="qr-code">
+                <p>↓当サイトのQRコードベア！</p>
+                <p>↓是非、ご家族やご友人にも</p>
+                <p>↓紹介してベア！</p>
+                <img id="qr-code" src="./img/QRCode.png">
+            </div>
+        </aside>
     </div>
 </body>
 </html>

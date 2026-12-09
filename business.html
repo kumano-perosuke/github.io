@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sweet Bear Perosuke's Official Home Page</title>
+    <link rel="stylesheet" href="./css/style.css">
+    <script type="module" src="./js/eventListener.js"></script>
+</head>
+<body class="pictures" id="business-page">
+    <div class="pictures-header">
+        <p>Business ビジネス</p>
+    </div>
+    <div class="pictures-body">
+        <div class="picture">
+            <p>Nice To Meet You<br>よろしくお願いいたします</p>
+            <img class="popup-picture" id="ntmy" src="./img/artBook/business/ntmy.png">
+        </div>
+        <div class="picture">
+            <p>Nice To Meet You(Real)<br>よろしくお願いいたします（実写）</p>
+            <img class="popup-picture" id="ntmyReal" src="./img/artBook/business/ntmyReal.png">
+        </div>
+        <div class="picture">
+            <p>Desk Work(Free)<br>デスクワーク（暇）</p>
+            <img class="popup-picture" id="deskWorkFree" src="./img/artBook/business/deskWorkFree.png">
+        </div>
+        <div class="picture">
+            <p>Desk Work(Free)(Real)<br>デスクワーク（暇）（実写）</p>
+            <img class="popup-picture" id="deskWorkFreeReal" src="./img/artBook/business/deskWorkFreeReal.png">
+        </div>
+        <div class="picture">
+            <p>Desk Work(Busy)<br>デスクワーク（忙しい）</p>
+            <img class="popup-picture" id="deskWorkBusy" src="./img/artBook/business/deskWorkBusy.png">
+        </div>
+        <div class="picture">
+            <p>Desk Work(Busy)(Real)<br>デスクワーク（忙しい）（実写）</p>
+            <img class="popup-picture" id="deskWorkBusyReal" src="./img/artBook/business/deskWorkBusyReal.png">
+        </div>
+        <div class="picture">
+            <p>Presentation<br>プレゼンテーション</p>
+            <img class="popup-picture" id="presentation" src="./img/artBook/business/presentation.png">
+        </div>
+        <div class="picture">
+            <p>Presentation(Real)<br>プレゼンテーション（実写）</p>
+            <img class="popup-picture" id="presentationReal" src="./img/artBook/business/presentationReal.png">
+        </div>
+        <div class="picture">
+            <p>Meeting<br>会議</p>
+            <img class="popup-picture" id="meeting" src="./img/artBook/business/meeting.png">
+        </div>
+        <div class="picture">
+            <p>Meeting(Real)<br>会議（実写）</p>
+            <img class="popup-picture" id="meetingReal" src="./img/artBook/business/meetingReal.png">
+        </div>
+    </div>
+    <dialog id="picture-modal" class="modal">
+        <div class="modal-content">
+            <img id="modal-image" src="" alt="拡大画像">
+            <div id="modal-buttons">
+                <a href="./img/artBook/events/spring.png" download="spring.png"><button id="save-button">Save<br>保存</button></a>
+                <button type="button" id="print-button">Print<br>印刷</button>
+                <button id="close-button">Close<br>閉じる</button>
+            </div>
+        </div>
+    </dialog>
+</body>
+</html>

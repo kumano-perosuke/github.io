@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sweet Bear Perosuke's Official Home Page</title>
+    <link rel="stylesheet" href="./css/style.css">
+    <script type="module" src="./js/eventListener.js"></script>
+</head>
+<body class="pictures" id="dailyLife-page">
+    <div class="pictures-header">
+        <p>DailyLife 日常</p>
+    </div>
+    <div class="pictures-body">
+        <div class="picture">
+            <p>Relax<br>くつろぐ</p>
+            <img class="popup-picture" id="relax" src="./img/artBook/dailyLife/relax.png">
+        </div>
+        <div class="picture">
+            <p>Relax(Real)<br>くつろぐ（実写）</p>
+            <img class="popup-picture" id="relaxReal" src="./img/artBook/dailyLife/relaxReal.png">
+        </div>
+        <div class="picture">
+            <p>Meal<br>食事</p>
+            <img class="popup-picture" id="meal" src="./img/artBook/dailyLife/meal.png">
+        </div>
+        <div class="picture">
+            <p>Meal(Real)<br>食事（実写）</p>
+            <img class="popup-picture" id="mealReal" src="./img/artBook/dailyLife/mealReal.png">
+        </div>
+        <div class="picture">
+            <p>Bath<br>風呂</p>
+            <img class="popup-picture" id="bath" src="./img/artBook/dailyLife/bath.png">
+        </div>
+        <div class="picture">
+            <p>Bath(Real)<br>風呂（実写）</p>
+            <img class="popup-picture" id="bathReal" src="./img/artBook/dailyLife/bathReal.png">
+        </div>
+        <div class="picture">
+            <p>Sleep<br>寝る</p>
+            <img class="popup-picture" id="sleep" src="./img/artBook/dailyLife/sleep.png">
+        </div>
+        <div class="picture">
+            <p>Sleep(Real)<br>寝る（実写）</p>
+            <img class="popup-picture" id="sleepReal" src="./img/artBook/dailyLife/sleepReal.png">
+        </div>
+    </div>
+    <dialog id="picture-modal" class="modal">
+        <div class="modal-content">
+            <img id="modal-image" src="" alt="拡大画像">
+            <div id="modal-buttons">
+                <a href="./img/artBook/events/spring.png" download="spring.png"><button id="save-button">Save<br>保存</button></a>
+                <button type="button" id="print-button">Print<br>印刷</button>
+                <button id="close-button">Close<br>閉じる</button>
+            </div>
+        </div>
+    </dialog>
+</body>
+</html>

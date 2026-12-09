@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sweet Bear Perosuke's Official Home Page</title>
+    <link rel="stylesheet" href="./css/style.css">
+    <script type="module" src="./js/eventListener.js"></script>
+</head>
+<body class="pictures" id="events-page">
+    <div class="pictures-header">
+        <p>季節・行事</p>
+    </div>
+    <div class="pictures-body">
+        <div class="picture">
+            <p>Spring<br>春</p>
+            <img class="popup-picture" id="spring" src="./img/artBook/events/spring.png">
+        </div>
+        <div class="picture">
+            <p>Spring(Real)<br>春（実写）</p>
+            <img class="popup-picture" id="springReal" src="./img/artBook/events/springReal.png">
+        </div>
+        <div class="picture">
+            <p>Summer<br>夏</p>
+            <img class="popup-picture" id="summer" src="./img/artBook/events/summer.png">
+        </div>
+        <div class="picture">
+            <p>Summer(Real)<br>夏（実写）</p>
+            <img class="popup-picture" id="summerReal" src="./img/artBook/events/summerReal.png">
+        </div>
+        <div class="picture">
+            <p>Autumn<br>秋</p>
+            <img class="popup-picture" id="autumn" src="./img/artBook/events/autumn.png">
+        </div>
+        <div class="picture">
+            <p>Autumn(Real)<br>秋（実写）</p>
+            <img class="popup-picture" id="autumnReal" src="./img/artBook/events/autumnReal.png">
+        </div>
+        <div class="picture">
+            <p>Winter<br>冬</p>
+            <img class="popup-picture" id="winter" src="./img/artBook/events/winter.png">
+        </div>
+        <div class="picture">
+            <p>Winter(Real)<br>冬（実写）</p>
+            <img class="popup-picture" id="winterReal" src="./img/artBook/events/winterReal.png">
+        </div>
+    </div>
+    <dialog id="picture-modal" class="modal">
+        <div class="modal-content">
+            <img id="modal-image" src="" alt="拡大画像">
+            <div id="modal-buttons">
+                <a href="./img/artBook/events/spring.png" download="spring.png"><button id="save-button">Save<br>保存</button></a>
+                <button type="button" id="print-button">Print<br>印刷</button>
+                <button id="close-button">Close<br>閉じる</button>
+            </div>
+        </div>
+    </dialog>
+</body>
+</html>
