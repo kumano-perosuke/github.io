@@ -1,18 +1,25 @@
 /* index */
 body {
-    height: 90rem;
+    height: 98rem;
     display: grid;
-    grid-template-rows: 1fr 3fr;
+    /*grid-template-rows: 0.2fr 3fr;*/
+    grid-template-rows: 18% 80%;
+    gap: 0.4%;
     background-color:rgb(220, 226, 214);
 }
 
+body * {
+    border-radius: 10px;
+}
+
 header {
-    height: 20rem;
     display: grid;
     grid-template-columns: 1.5fr 0.8fr 1fr;
-    /*border: 4px solid #333333;
-    border-radius: 4px;*/
     background-color:rgb(234, 221, 119);
+}
+
+header * {
+    max-height: 32%;
 }
 
 .title {
@@ -36,41 +43,44 @@ header {
 
 .clock {
     padding: 18% 6% 2% 6%;
-    font-size: 2.0rem;
+    font-size: 1.8rem;
     font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
     font-style:inherit;
     color:darkgreen;
 }
 
 .header-image {
-    width: 90%;
-    padding: 1% 1% 1% 1%;
+    /*max-height: 90%;*/
+    /* margin-top: 5%; */
+    padding: 2% 2% 2% 2%;
 }
 
-.header-image-src {
-    min-width: 90%;
-    min-height: 90%;
+.header-image img {
+    min-width: 50%;
+    min-height: 50%;
+    padding: 2% 0% 0% 12%;
 }
 
 .main-aria {
     height: 60rem;
     display: grid;
-    grid-template-columns: 0.6fr 3.4fr;
-    gap: 0.4rem;
+    grid-template-columns: 0.6fr 3.0fr 0.6fr;
+    gap: 0.2rem;
     /*background-color:beige;*/
 }
 
-.side-menu {
+.left-side {
     /*height: 90%;*/
     display: grid;
-    grid-template-rows: 2fr 1fr;
-    padding: 4% 2% 1% 5%;
+    grid-template-rows: 30% 30% 40%;
+    gap: 2%;
+    padding: 18% 2% 1% 5%;
     background-color:rgb(191, 184, 172);
 }
 
 .menu-header {
-    font-size: 30px;
-    padding: 1% 1% 4% 1%;
+    font-size: 24px;
+    padding: 1% 1% 4% 4%;
     background-color:rgb(109, 126, 158);
 }
 
@@ -78,24 +88,28 @@ header {
     font-size: 20px;
 }
 
-.menu-item {
-    margin: 1% 0% 1% 4%;
+.menu-button {
+    margin: 4% 0% 1% 4%;
+    padding-left: 8%;
     background-color:aliceblue;
+    cursor: pointer;
+    font-size: 12px;
 }
 
-.version-info {
-    font-size: 14px;
-    padding: 30% 10% 0% 10%;
+.left-affiliate {
+    padding: 10% 0% 0% 2%;
+    background-color:rgb(191, 184, 172);
 }
-/*
-.main {
-    height: 90%;
+
+.left-affiliate img {
+    width:98%;
 }
-*/
-.widgets {
-    height: 40px;
-    width: 80px;
+
+.clickMe img {
+    max-width: 100%;
+    cursor: pointer;
 }
+
 .weather {
     height: 40%;
     width: 80%;
@@ -140,6 +154,7 @@ header {
 }
 
 .title-small {
+    padding-left: 10%;
     font: 100% fantasy;
     font-size: 20px;
 }
@@ -150,23 +165,58 @@ header {
   height: 100%;
 }
 
+.right-side {
+    /*height: 90%;*/
+    display: grid;
+    grid-template-rows: 30% 30% 40%;
+    gap: 2%;
+    padding: 18% 2% 1% 5%;
+    background-color:rgb(169, 240, 237);
+}
+
+.right-affiliate {
+    padding: 8% 0% 0% 4%;
+    background-color:rgb(169, 240, 237);
+}
+
+.right-affiliate img {
+    width:98%;
+}
+
+.qr-code {
+    padding-left: 10%;
+}
+
+.qr-code p {
+    font-size: 0.7rem;
+    color: red;
+}
+
+.qr-code img {
+    max-width: 80%;
+}
+
 /* HOME */
-.home-body {
+.inner-body {
     display: grid;
     grid-template-rows: 20% 18% 18%;
     /*width: 90%;*/
-    padding: 2% 10% 2% 10%;
+    padding: 2% 6% 2% 4%;
     background-color:rgb(198, 203, 210);
 }
 
 .weatherNewsNikkei {
     display: grid;
     /*grid-template-columns: 1fr 1fr 1fr;*/
-    grid-template-columns: 40% 30% 30%;
-    gap: 2%;
+    grid-template-columns: 30% 28% 24%;
+    gap: 6%;
     /*margin: 2% 2% 2% 2%;*/
     width: 90%;
     /*background-color:coral;*/
+}
+
+.weatherNewsNikkei * {
+    max-height: 90%;
 }
 
 .weather-graphic {
@@ -182,11 +232,216 @@ header {
 
 .ad-contents {
     display: flex;
-    gap: 2%;
-    margin: 2% 2% 2% 2%;
+    gap: 1%;
+    margin: 2% 2% 2% 0%;
 }
 
 .content {
     width: 16%;
+    text-align: center;
+}
+
+.movie {
+    max-height: 30%;
+}
+
+/* 自己紹介 */
+#self-introduction {
+    display: grid;
+    grid-template-rows: 5% 70%;
+}
+
+#self-introduction-header {
+    text-align: center;
+    font-size: 2rem;
+}
+
+/* イラスト集 */
+#art-book {
+    display: grid;
+    grid-template-rows: 4% 2% 14% 80%;
+    gap: 2%
+}
+
+#art-book-header {
+    text-align: center;
+    font-size: 2rem;
+}
+
+#art-book-discription {
+    text-align: center;
+    font-size: 1.4rem;
+}
+
+#art-book-menu {
+    display: grid;
+    grid-template-columns: 22% 22% 22% 22% 22%;
+    gap: 2%;
+    overflow-x: auto;
+    padding-left: 2%;
+}
+
+#art-book-body {
+    margin-top: 0.1%;
+    min-width: 98%;
+    height: 85%;
+}
+
+.art-category {
+    text-align: center;
+    font-size: 0.76rem;
+    cursor: pointer;
+}
+
+.art-category img {
+    max-width: 96%
+}
+
+/* イラスト集個別ページ */
+.pictures {
+    display: grid;
+    grid-template-rows: 4% 96%;
+    gap: 2%;
+    background-color: rgb(219, 222, 228);
+}
+
+.pictures-header {
+    text-align: center;
+    font-size: 1.8rem;
+}
+
+.pictures-body {
+    display: grid;
+    grid-template-rows: 16% 16% 16% 16%;
+    grid-template-columns: 24% 24% 24% 24%;
+    gap: 1%;
+    padding-left: 4%;
+    text-align: center;
+}
+
+/* .picture img {*/
+.popup-picture {
+    max-width: 94%;
+    cursor: pointer;
+}
+
+/* モーダル自体のデザイン */
+#picture-modal {
+  border: none;
+  border-radius: 8px;
+  background: #fff;
+  /*max-width: 100vw;
+  max-height: 100vh;*/
+  position: fixed;
+  inset: auto;
+  margin: 0;
+  /*position: absolute; /* 基準を指定 */
+  /*top:  4%;          /* 上端からの距離 */
+  /*left: 1%;         /* 左端からの距離 */
+}
+
+/* 背景の暗転（::backdrop擬似要素） */
+/*
+#picture-modal::backdrop {
+  background: rgba(0, 0, 0, 0.75);
+}
+*/
+
+.modal-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+#modal-image {
+  /*max-width: 20vw;
+  max-height: 20vh;*/
+  object-fit: contain;
+}
+
+#modal-buttons {
+    display: grid;
+    grid-template-columns: 33% 33% 33%;
+    gap: 0.3%;
+    height: 20%;
+    width: 98%;
+}
+
+#modal-buttons button {
+    height: 96%;
+}
+
+#modal-buttons a {
+    height: 96%;
+}
+
+#modal-buttons a button {
+    width: 100%;
+    height: 100%;
+}
+
+/* 印刷時のみ適用されるスタイル */
+@media print {
+    /* 印刷したくない要素を非表示にする */
+    html, body {
+        width: 100%;
+        height: 100%;
+        margin: 0;
+        padding: 0;
+        overflow: hidden;
+    }
+    body * {
+        visibility: hidden;
+    }
+    /* 印刷したい画像だけを表示する */
+    .print-target {
+        visibility: visible;
+        position: fixed;
+        top: 0;
+        left: 0;
+        min-width: 100%;
+        min-height: 100%;
+    }
+}
+
+@page { 
+    size: A4 portrait;
+    margin: 0; 
+}
+
+/* 更新履歴 */
+#update-history {
+    display: grid;
+    grid-template-rows: 5% 90%;
+    gap: 1%;
+}
+
+#update-history-header {
+    width: 98%;
+    /*background-color: rgb(229, 234, 223);*/
+    padding-top: 4%;
+    text-align: center; 
+    font-size: 1.8rem;
+}
+
+.pictures-body .picture {
+    font-size: 0.8rem;
+}
+
+/* 更新履歴 */
+#update-history-body {
+    width: 98%;
+    background-color: rgb(183, 175, 199);
+    padding: 2.0%;
+}
+
+.update-history-year {
+    font-size: 1.6rem;
+    text-align: center;
+}
+
+.update-history-content {
+    font-size: 1.2rem;
     text-align: center;
 }
