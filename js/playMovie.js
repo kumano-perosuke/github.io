@@ -1,15 +1,17 @@
 const sleep = (msec) => new Promise((resolve) => setTimeout(resolve, msec));
-const imageElement = document.getElementById('top-image');
-const imageList = [];
-const DANCE_HTML = 'dance.html';
-const HOOP_HTML = 'hoop.html';
-
-let max = 0;
-let imagePath = '';
-let documentName = '';
+const ID_DANCE = "dance";
+const ID_TAISOU = "taisou";
+const ID_HOOP = "hoop";
+const ID_PINPON = "pinpon";
+const ID_DRAW_PEROSUKE = "draw-perosuke";
+const ID_ANBA = "anba";
+const playingMovies = [];
 
 // 一定時間ごとに画像を変える
 async function changeImage(element, images, idx, interval) {
+    if (images.length <= 1) {
+      return;
+    }
     await sleep(interval);
     element.src = images[idx];
     changeImage(
@@ -21,25 +23,43 @@ async function changeImage(element, images, idx, interval) {
 }
 
 // ムービー上映
-function playMovie() {
-  switch (documentName) {
-    case DANCE_HTML:
-      imagePath = './img/top/dance_';
+export default function playMovie(id) {
+  let max = 0;
+  let imagePath = '';
+  let speed = 100;
+  let imageList = [];
+  switch (id) {
+    case ID_DANCE:
+      imagePath = './img/dance/dance_';
       max = 5;
       break;
-    case HOOP_HTML:
+    case ID_TAISOU:
+      imagePath = './img/taisou/taisou_';
+      max = 8;
+      speed = 200;
+      break;
+    case ID_HOOP:
       imagePath = './img/hoop/hoop_';
       max = 3;
+      break;
+    case ID_PINPON:
+      imagePath = './img/pinpon/pinpon_';
+      max = 16;
+      break;
+    case ID_DRAW_PEROSUKE:
+      imagePath = './img/drawPerosuke/drawPerosuke_';
+      max = 53;
+      speed = 400;
+      break;
+    case ID_ANBA:
+      imagePath = './img/anba/anba_';
+      max = 3;
+      speed = 120;
       break;
   }
   for (let i=0; i<=max; i++) {
     imageList.push(imagePath + i + '.png');
   }
-  changeImage(imageElement, imageList, 0, 100);
+  playingMovies.push(id);
+  changeImage(document.getElementById(id), imageList, 0, speed);
 }
-
-window.addEventListener('load', () => {
-    // 画面がロードされたらドキュメント名取得
-    documentName = window.location.pathname.split('/').pop();
-    playMovie();
-});
