@@ -80,6 +80,7 @@ window.addEventListener('load', () => {
 
 //ムービー
 for (let i = 0; i < movies.length; i++) {
+    console.log(movies[i].id);
     if (movies[i].complete) {
         playMovie(movies[i].id);
     }

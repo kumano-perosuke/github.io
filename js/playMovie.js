@@ -13,9 +13,7 @@ async function changeImage(element, images, idx, interval) {
       return;
     }
     await sleep(interval);
-    if(element) {
-      element.src = images[idx];
-    }
+    element.src = images[idx];
     changeImage(
         element,
         images,
