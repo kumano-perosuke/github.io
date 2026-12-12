@@ -257,7 +257,7 @@ header * {
 }
 
 #draw-perosuke {
-    height:58%;
+    min-height:32%;
     /*padding-top: 1.2%;*/
 }
 
@@ -282,6 +282,18 @@ header * {
     display: grid;
     grid-template-rows: 4% 2% 14% 80%;
     gap: 2%
+}
+
+#art-book-top {
+    /*
+    display: flex;
+    align-items: center;
+    */
+    padding-top: 14%;
+}
+
+#art-book-top img {
+    width: 56rem;
 }
 
 #art-book-header {
