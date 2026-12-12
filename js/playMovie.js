@@ -5,7 +5,7 @@ const ID_HOOP = "hoop";
 const ID_PINPON = "pinpon";
 const ID_DRAW_PEROSUKE = "draw-perosuke";
 const ID_ANBA = "anba";
-const playingMovies = [];
+//const playingMovies = [];
 
 // 一定時間ごとに画像を変える
 async function changeImage(element, images, idx, interval) {
@@ -60,6 +60,9 @@ export default function playMovie(id) {
   for (let i=0; i<=max; i++) {
     imageList.push(imagePath + i + '.png');
   }
-  playingMovies.push(id);
-  changeImage(document.getElementById(id), imageList, 0, speed);
+  //playingMovies.push(id);
+  const element = document.getElementById(id);
+  if(element) {
+    changeImage(element , imageList, 0, speed);
+  }
 }
