@@ -10,6 +10,7 @@ const ID_MENU_UPDATE_HISTORY = 'menu-update-history';
 const ID_DANCE = 'dance';
 const ID_TAISOU = 'taisou';
 const ID_HOOP = 'hoop';
+const ID_DRAW_PEROSUKE = "draw-perosuke";
 const ID_PINPON = 'pinpon';
 const ID_ANBA = 'anba';
 const ID_CONTENTS = 'contents';
@@ -117,6 +118,7 @@ if (DOC_MENU_SELF_INTRO) {
         changeSource(ID_CONTENTS, PATH_SELF_INTRO);
         changeHtml(ID_HEADER_MOVIE, HTML_HOOP);
         playMovie(ID_HOOP);
+        playMovie(ID_DRAW_PEROSUKE);
     });
 }
 
