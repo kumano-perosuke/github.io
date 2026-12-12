@@ -62,7 +62,6 @@ export default function playMovie(id) {
   }
   //playingMovies.push(id);
   const element = document.getElementById(id);
-  console.log(element);
   if(element) {
     changeImage(element , imageList, 0, speed);
   }

@@ -58,7 +58,7 @@ const DOC_MENU_SELF_INTRO = document.getElementById(ID_MENU_SELF_INTRO);
 const DOC_MENU_ART_BOOK = document.getElementById(ID_MENU_ART_BOOK);
 const DOC_MENU_UPDATE_HISTORY = document.getElementById(ID_MENU_UPDATE_HISTORY);
 const DOC_CLICK_ME = document.getElementById(ID_CLICK_ME);
-const movies = document.getElementsByClassName(CLASS_MOVIE);
+//const movies = document.getElementsByClassName(CLASS_MOVIE);
 const menuButtons = document.getElementsByClassName(MENU_BUTTON);
 const eventsButton = document.getElementById(ID_EVENTS);
 const schoolButton = document.getElementById(ID_SCHOOL);
@@ -77,6 +77,7 @@ window.addEventListener('load', () => {
         document.getElementById(ID_MENU_HOME).style.color = "red";
     }
     //ムービー
+    const movies = document.getElementsByClassName(CLASS_MOVIE);
     for (let i = 0; i < movies.length; i++) {
         if (movies[i].complete) {
             playMovie(movies[i].id);
