@@ -256,6 +256,27 @@ header * {
     font-size: 2rem;
 }
 
+#draw-perosuke {
+    height:58%;
+    /*padding-top: 1.2%;*/
+}
+
+#draw-perosuke {
+    float: left;
+    margin: 0% 2% 2% 2%;
+}
+
+.si {
+    font-size: 0.8rem;
+    font-style:unset;
+    margin: 0% 1% 0% 1%;
+}
+
+.si-title {
+    color:#b72e2e;
+    display: inline-block;
+}
+
 /* イラスト集 */
 #art-book {
     display: grid;
