@@ -76,14 +76,20 @@ window.addEventListener('load', () => {
     if (DOC_MENU_HOME) {
         document.getElementById(ID_MENU_HOME).style.color = "red";
     }
+    //ムービー
+    for (let i = 0; i < movies.length; i++) {
+        if (movies[i].complete) {
+            playMovie(movies[i].id);
+        }
+    }
 })
 
 //ムービー
-for (let i = 0; i < movies.length; i++) {
+/*for (let i = 0; i < movies.length; i++) {
     if (movies[i].complete) {
         playMovie(movies[i].id);
     }
-}
+}*/
 
 //メニュー
 for (let i = 0; i < menuButtons.length; i++) {
