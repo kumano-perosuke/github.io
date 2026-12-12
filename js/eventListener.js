@@ -80,7 +80,6 @@ window.addEventListener('load', () => {
 
 //ムービー
 for (let i = 0; i < movies.length; i++) {
-    console.log(movies[i].id);
     if (movies[i].complete) {
         playMovie(movies[i].id);
     }
@@ -119,7 +118,7 @@ if (DOC_MENU_SELF_INTRO) {
         changeSource(ID_CONTENTS, PATH_SELF_INTRO);
         changeHtml(ID_HEADER_MOVIE, HTML_HOOP);
         playMovie(ID_HOOP);
-        playMovie(ID_DRAW_PEROSUKE);
+        //playMovie(ID_DRAW_PEROSUKE);
     });
 }
 
