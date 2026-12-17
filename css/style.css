@@ -73,11 +73,15 @@ header * {
     background-color: rgb(222, 182, 207);
     display: grid;
     grid-template-columns: 0.2fr 0.2fr 0.2fr 0.2fr 0.2fr;
-    padding: 0% 10% 0% 10%;
+    padding: 0% 2% 0% 2%;
 }
 
 .bottom-affiliate {
-    margin: 1% 1% 1% 1%;
+    margin: 4% 4% 4% 8%;
+}
+
+.bottom-affiliate img {
+    height: 80%;
 }
 
 .left-side {
