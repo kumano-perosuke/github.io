@@ -168,6 +168,12 @@ header * {
     height: 26vh;
 }
 
+.dmm {
+    width:  32vh;
+    height: 26vh;
+    padding: 10% 0% 0% 0%;
+}
+
 .title-small {
     padding-left: 10%;
     font: 100% fantasy;
