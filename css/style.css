@@ -69,6 +69,23 @@ header * {
     /*background-color:beige;*/
 }
 
+.middle-affiliate-aria {
+    background-color:rgb(198, 203, 210);
+    display: grid;
+    grid-template-columns: 0.23fr 0.23fr 0.23fr 0.23fr;
+    padding: 2% 2% 2% 4%;
+    margin-bottom: 0.2%;
+    width: 82%;
+}
+
+.middle-affiliate {
+    margin: 4% 4% 4% 4%;
+}
+
+.middle-affiliate * {
+    width: 90%;
+}
+
 .bottom-affiliate-aria {
     background-color: rgb(222, 182, 207);
     display: grid;
@@ -172,6 +189,7 @@ header * {
     width:  32vh;
     height: 26vh;
     padding: 10% 0% 0% 0%;
+    height: 84%;
 }
 
 .title-small {
@@ -220,7 +238,7 @@ header * {
 /* HOME */
 .inner-body {
     display: grid;
-    grid-template-rows: 20% 18% 18%;
+    grid-template-rows: 20% 18% 18% 18%;
     /*width: 90%;*/
     padding: 2% 6% 2% 4%;
     background-color:rgb(198, 203, 210);
@@ -269,7 +287,7 @@ header * {
 /* 自己紹介 */
 #self-introduction {
     display: grid;
-    grid-template-rows: 5% 70%;
+    grid-template-rows: 5% 64% 12% 12% 12%;
 }
 
 #self-introduction-header {
