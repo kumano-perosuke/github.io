@@ -69,6 +69,11 @@ header * {
     /*background-color:beige;*/
 }
 
+.middle-affiliate-motion {
+    width: 82%;
+    padding: 0% 0% 0% 10%;
+}
+
 .middle-affiliate-aria {
     background-color:rgb(198, 203, 210);
     display: grid;
@@ -287,12 +292,22 @@ header * {
 /* 自己紹介 */
 #self-introduction {
     display: grid;
-    grid-template-rows: 5% 64% 12% 12% 12%;
+    grid-template-rows: 5% 32% 12% 12% 12% 12%;
 }
 
 #self-introduction-header {
     text-align: center;
     font-size: 2rem;
+}
+
+#self-introduction-top {
+    display: grid;
+    grid-template-columns: 58% 50%;
+}
+
+#si-top-text {
+    /*margin: 2% 2% 2% 16%;*/
+    padding: 0% 0% 0% 14%;
 }
 
 #draw-perosuke {
@@ -485,7 +500,7 @@ header * {
 /* 更新履歴 */
 #update-history {
     display: grid;
-    grid-template-rows: 5% 90%;
+    grid-template-rows: 5% 60% 12% 12% 12%;
     gap: 1%;
 }
 
