@@ -500,7 +500,7 @@ header * {
 /* 更新履歴 */
 #update-history {
     display: grid;
-    grid-template-rows: 5% 60% 12% 12% 12%;
+    grid-template-rows: 5% 60% 12% 12%;
     gap: 1%;
 }
 
