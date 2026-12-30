@@ -406,8 +406,22 @@ header * {
     text-align: center;
 }
 
+#certifications .pictures-body {
+    display: grid;
+    grid-template-rows: 24% 24% 24% 24%;
+    grid-template-columns: 24% 24% 24% 24%;
+    gap: 3.2%;
+    padding-left: 4%;
+    text-align: center;
+}
+
 /* .picture img {*/
 .popup-picture {
+    max-width: 94%;
+    cursor: pointer;
+}
+
+.certifications-popup-picture {
     max-width: 94%;
     cursor: pointer;
 }
@@ -532,3 +546,42 @@ header * {
     font-size: 1.2rem;
     text-align: center;
 }
+
+/* 資格一覧 */
+#certifications {
+    display: grid;
+    grid-template-rows: 6% 4% 60%;
+    gap: 0.4%;
+}
+
+#certifications-header {
+    text-align: center;
+    font-size: 1.6rem;
+}
+
+#certifications-discription {
+    text-align: center;
+    font-size: 1.0rem;
+}
+
+/*
+#certifications-body {
+    display: grid;
+    grid-template-rows: 32% 32% 32%;
+    gap: 2%;
+}
+
+.certifications-row {
+    display: grid;
+    grid-template-columns: 24% 24% 24% 24%;
+    gap: 2%;
+}
+
+.certification {
+    text-align: center;
+}
+
+.certification img {
+    width: 80%;
+}
+*/
