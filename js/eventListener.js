@@ -6,6 +6,7 @@ import changeHtml from './changeHtml.js';
 const ID_MENU_HOME = 'menu-home';
 const ID_MENU_SELF_INTRO = 'menu-self-intro';
 const ID_MENU_ART_BOOK = 'menu-art-book';
+const ID_MENU_CERTIFICATIONS_LIST = 'menu-certifications-list';
 const ID_MENU_UPDATE_HISTORY = 'menu-update-history';
 const ID_DANCE = 'dance';
 const ID_TAISOU = 'taisou';
@@ -36,6 +37,7 @@ const PATH_SIGNS = './signs.html';
 const PATH_SCHOOL = './school.html';
 const PATH_BUSINESS = './business.html';
 const PATH_DAILY_LIFE = './dailyLife.html';
+const PATH_CERTIFICATIONS_LIST = './certifications.html';
 const PATH_UPDATE_HISTORY = './updateHistory.html';
 const PATH_CLICK_ME = './img/clickMe/clickMe.png';
 const PATH_IYAN_H = './img/clickMe/iyanH.png';
@@ -51,11 +53,13 @@ const HTML_ANBA = '<img src=\"./img/anba/anba_0.png\" id=\"anba\" class=\"movie\
 const CLASS_MOVIE = 'movie';
 const MENU_BUTTON = 'menu-button';
 const POPUP_PICTURE = 'popup-picture';
+const CERTIFICATIONS_POPUP_PICTURE = 'certifications-popup-picture';
 
 //ELEMENT
 const DOC_MENU_HOME = document.getElementById(ID_MENU_HOME);
 const DOC_MENU_SELF_INTRO = document.getElementById(ID_MENU_SELF_INTRO);
 const DOC_MENU_ART_BOOK = document.getElementById(ID_MENU_ART_BOOK);
+const DOC_MENU_CERTIFICATIONS_LIST = document.getElementById(ID_MENU_CERTIFICATIONS_LIST);
 const DOC_MENU_UPDATE_HISTORY = document.getElementById(ID_MENU_UPDATE_HISTORY);
 const DOC_CLICK_ME = document.getElementById(ID_CLICK_ME);
 //const movies = document.getElementsByClassName(CLASS_MOVIE);
@@ -66,6 +70,7 @@ const businessButton = document.getElementById(ID_BUSINESS);
 const dailyLifeButton = document.getElementById(ID_DAILY_LIFE);
 const signsButton = document.getElementById(ID_SIGNS);
 const pictures = document.getElementsByClassName(POPUP_PICTURE);
+const certificationsPictures = document.getElementsByClassName(CERTIFICATIONS_POPUP_PICTURE);
 const modalImage = document.getElementById(ID_MODAL_IMAGE);
 const modal = document.getElementById(ID_PICTURE_MODAL);
 const closeButton = document.getElementById(ID_CLOSE_BUTTON);
@@ -167,6 +172,29 @@ for (let i = 0; i < pictures.length; i++) {
     });
 }
 
+//certificationsPictures
+for (let i = 0; i < certificationsPictures.length; i++) {
+    let picture = certificationsPictures[i];
+    picture.addEventListener('click', () => {
+        // 画像の座標・大きさを取得
+        const rect = picture.getBoundingClientRect();
+        // モーダルの位置設定
+        modal.style.left = `12vw`;
+        modal.style.top = `8vw`;
+        //modal.style.top = `${rect.top - rect.height * 0.2}px`;
+        // モーダルの大きさ設定
+        modal.style.height = `36vh`;
+        modal.style.width = `48vw`;
+        // クリックされた画像のURLをセット
+        modalImage.src = picture.src;
+        // 画像の大きさ設定
+        modalImage.style.height = `30vh`;
+        modalImage.style.width = `50vw`;
+        // モーダルを表示
+        modal.showModal();
+    });
+}
+
 // 閉じるボタンで非表示
 if (closeButton) {
     closeButton.addEventListener('click', () => {
@@ -221,6 +249,16 @@ if (businessButton) {
 if (signsButton) {
     signsButton.addEventListener('click', () => {
         changeSource("art-book-body", PATH_SIGNS);
+    });
+}
+
+//資格一覧
+if (DOC_MENU_CERTIFICATIONS_LIST) {
+    DOC_MENU_CERTIFICATIONS_LIST.addEventListener('click', () => {
+        document.getElementById(ID_MENU_HOME).style.color = "black";
+        changeSource(ID_CONTENTS, PATH_CERTIFICATIONS_LIST);
+        changeHtml(ID_HEADER_MOVIE, HTML_ANBA);
+        playMovie(ID_ANBA);
     });
 }
 
