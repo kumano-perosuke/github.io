@@ -550,7 +550,7 @@ header * {
 /* 資格一覧 */
 #certifications {
     display: grid;
-    grid-template-rows: 6% 4% 60%;
+    grid-template-rows: 6% 4% 60% 16%;
     gap: 0.4%;
 }
 
