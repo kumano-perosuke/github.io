@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kumano Perosuke's Home Page</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script type="module" src="./js/eventListener.js"></script>
+</head>
+<body class="pictures" id="certifications">
+    <div id="certifications-header">
+        <p>Certifications List 資格一覧</p>
+    </div>
+    <div id="certifications-discription">
+        <p>僕が取得した資格、勉強中の資格の一覧ベア。</p>
+    </div>
+    <div class="pictures-body">
+        <div class="picture">
+            <p>基本情報技術者<br>取得時期：2008/05</p>
+            <img class="certifications-popup-picture" src="./img/certifications/FE.png">            
+        </div>
+        <div class="picture">
+            <p>ソフトウェア開発技術者<br>取得時期：2008/12</p>
+            <img class="certifications-popup-picture" src="./img/certifications/SW.png">
+        </div>
+        <div class="picture">
+            <p>ビジネス実務法務検定３級<br>取得時期：2011/08</p>
+            <img class="certifications-popup-picture" src="./img/certifications/businessThird.png">
+        </div>
+         <div class="picture">
+            <p>ビジネス実務法務検定２級<br>取得時期：2011/08</p>
+            <img class="certifications-popup-picture" src="./img/certifications/businessSecond.png">
+        </div>
+        <div class="picture">
+            <p>知的財産管理技能士３級<br>取得時期：2012/08</p>
+            <img class="certifications-popup-picture" src="./img/certifications/chitekiZaisanThird.png">
+        </div>
+        <div class="picture">
+            <p>Oracle Javaプログラマ Silver SE 17<br>勉強中…</p>
+            <img class="certifications-popup-picture" src="./img/certifications/studying.png">
+        </div>
+        <div class="picture">
+            <p>ORACLE Silver SQL 26ai<br>勉強中…</p>
+            <img class="certifications-popup-picture" src="./img/certifications/studying.png">
+        </div>
+        <div class="picture">
+            <p>ディープラーニングＧ検定<br>勉強中…</p>
+            <img class="certifications-popup-picture" src="./img/certifications/studying.png">
+        </div>
+    </div>
+    <dialog id="picture-modal" class="modal">
+        <div class="modal-content">
+            <img id="modal-image" src="" alt="拡大画像">
+            <div id="modal-buttons">
+                <button id="close-button">Close<br>閉じる</button>
+            </div>
+        </div>
+    </dialog>
+</body>
+</html>
