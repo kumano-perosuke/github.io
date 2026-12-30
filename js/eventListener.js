@@ -13,6 +13,7 @@ const ID_TAISOU = 'taisou';
 const ID_HOOP = 'hoop';
 const ID_DRAW_PEROSUKE = "draw-perosuke";
 const ID_PINPON = 'pinpon';
+const ID_nawatobi = 'nawatobi';
 const ID_ANBA = 'anba';
 const ID_CONTENTS = 'contents';
 const ID_HEADER_MOVIE = 'header-movie';
@@ -47,6 +48,7 @@ const HTML_DANCE = '<img src=\"./img/dance/dance_0.png\" id=\"dance\" class=\"mo
 const HTML_TAISOU = '<img src=\"./img/taisou/taisou_0.png\" id=\"taisou\" class=\"movie\"></img>';
 const HTML_HOOP = '<img src=\"./img/hoop/hoop_0.png\" id=\"hoop\" class=\"movie\"></img>';
 const HTML_PINPON = '<img src=\"./img/pinpon/pinpon_0.png\" id=\"pinpon\" class=\"movie\"></img>';
+const HTML_NAWATOBI = '<img src=\"./img/nawatobi/nawatobi_0.png\" id=\"nawatobi\" class=\"movie\"></img>';
 const HTML_ANBA = '<img src=\"./img/anba/anba_0.png\" id=\"anba\" class=\"movie\"></img>';
 
 //CLASS
@@ -257,8 +259,8 @@ if (DOC_MENU_CERTIFICATIONS_LIST) {
     DOC_MENU_CERTIFICATIONS_LIST.addEventListener('click', () => {
         document.getElementById(ID_MENU_HOME).style.color = "black";
         changeSource(ID_CONTENTS, PATH_CERTIFICATIONS_LIST);
-        changeHtml(ID_HEADER_MOVIE, HTML_ANBA);
-        playMovie(ID_ANBA);
+        changeHtml(ID_HEADER_MOVIE, HTML_NAWATOBI);
+        playMovie(ID_nawatobi);
     });
 }
 

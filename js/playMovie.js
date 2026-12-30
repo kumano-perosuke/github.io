@@ -4,6 +4,7 @@ const ID_TAISOU = "taisou";
 const ID_HOOP = "hoop";
 const ID_PINPON = "pinpon";
 const ID_DRAW_PEROSUKE = "draw-perosuke";
+const ID_NAWATOBI = "nawatobi";
 const ID_ANBA = "anba";
 //const playingMovies = [];
 
@@ -50,6 +51,11 @@ export default function playMovie(id) {
       imagePath = './img/drawPerosuke/drawPerosuke_';
       max = 53;
       speed = 400;
+      break;
+    case ID_NAWATOBI:
+      imagePath = './img/nawatobi/nawatobi_';
+      max = 1;
+      speed = 120;
       break;
     case ID_ANBA:
       imagePath = './img/anba/anba_';
