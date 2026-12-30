@@ -7,6 +7,8 @@
     <link rel="stylesheet" href="css/style.css">
     <script type="module" src="./js/eventListener.js"></script>
     <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2294806892259196" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="https://pyscript.net/alpha/pyscript.css" />
+    <script defer src="https://pyscript.net/alpha/pyscript.js"></script>
 </head>
 <body>
     <header>
@@ -108,5 +110,21 @@
             <img border="0" width="1" height="1" src="https://www19.a8.net/0.gif?a8mat=2I116J+2RFESY+0K+1180QP" alt="">
         </div>
     </div>
+    <py-script>
+        import requests
+        from bs4 import BeautifulSoup
+        url = "https://news.yahoo.co.jp/rss/topics/top-picks.xml"
+        response = requests.get(url)
+        soup = BeautifulSoup(response.text, 'xml')
+        news_html = ""
+        for item in soup.find_all("item")[:10]:
+            title = item.title.get_text()
+            link = item.link.get_text()
+            news_html += f"""
+                <a href="{link}" target="_blank" style="white-space: nowrap;">{title}</a><br>
+            """
+        with open("news.html", "w", encoding="utf-8") as f:
+            f.write(news_html)
+    </py-script>
 </body>
 </html>
