@@ -10,6 +10,7 @@ const ID_MENU_CERTIFICATIONS_LIST = 'menu-certifications-list';
 const ID_MENU_UPDATE_HISTORY = 'menu-update-history';
 const ID_DANCE = 'dance';
 const ID_TAISOU = 'taisou';
+const ID_NEW_YEAR = 'newYear';
 const ID_HOOP = 'hoop';
 const ID_DRAW_PEROSUKE = "draw-perosuke";
 const ID_PINPON = 'pinpon';
@@ -46,6 +47,7 @@ const PATH_IYAN_H = './img/clickMe/iyanH.png';
 // HTML
 const HTML_DANCE = '<img src=\"./img/dance/dance_0.png\" id=\"dance\" class=\"movie\"></img>';
 const HTML_TAISOU = '<img src=\"./img/taisou/taisou_0.png\" id=\"taisou\" class=\"movie\"></img>';
+const HTML_NEW_YEAR = '<img src=\"./img/newYear/2027_0.png\" id=\"newYear\" class=\"movie\"></img>';
 const HTML_HOOP = '<img src=\"./img/hoop/hoop_0.png\" id=\"hoop\" class=\"movie\"></img>';
 const HTML_PINPON = '<img src=\"./img/pinpon/pinpon_0.png\" id=\"pinpon\" class=\"movie\"></img>';
 const HTML_NAWATOBI = '<img src=\"./img/nawatobi/nawatobi_0.png\" id=\"nawatobi\" class=\"movie\"></img>';
@@ -119,9 +121,11 @@ if (DOC_MENU_HOME) {
         document.getElementById(ID_MENU_HOME).style.color = "red";
         changeSource(ID_CONTENTS, PATH_HOME);
         /*changeHtml(ID_HEADER_MOVIE, HTML_DANCE);*/
-        changeHtml(ID_HEADER_MOVIE, HTML_TAISOU);
-        /*playMovie(ID_DANCE);*/
-        playMovie(ID_TAISOU);
+        //changeHtml(ID_HEADER_MOVIE, HTML_TAISOU);
+        changeHtml(ID_HEADER_MOVIE, HTML_NEW_YEAR);
+        //playMovie(ID_DANCE);
+        //playMovie(ID_TAISOU);
+        playMovie(ID_NEW_YEAR);
     });
 }
 

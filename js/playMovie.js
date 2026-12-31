@@ -1,6 +1,7 @@
 const sleep = (msec) => new Promise((resolve) => setTimeout(resolve, msec));
 const ID_DANCE = "dance";
 const ID_TAISOU = "taisou";
+const ID_NEW_YEAR = "newYear"
 const ID_HOOP = "hoop";
 const ID_PINPON = "pinpon";
 const ID_DRAW_PEROSUKE = "draw-perosuke";
@@ -38,6 +39,12 @@ export default function playMovie(id) {
       imagePath = './img/taisou/taisou_';
       max = 8;
       speed = 200;
+      break;
+    case ID_NEW_YEAR:
+      console.log(ID_NEW_YEAR);
+      imagePath = './img/newYear/2027_';
+      max = 1;
+      speed = 300;
       break;
     case ID_HOOP:
       imagePath = './img/hoop/hoop_';
